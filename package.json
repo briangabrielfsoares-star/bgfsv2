@@ -1,0 +1,33 @@
+{
+  "name": "bgfs-digital",
+  "version": "2.0.3",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "zip": "bash scripts/generate-zip.sh"
+  },
+  "dependencies": {
+    "firebase": "10.14.1",
+    "lucide-react": "0.468.0",
+    "next": "15.5.19",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "19.0.2",
+    "@types/react-dom": "19.0.2",
+    "autoprefixer": "10.5.2",
+    "eslint": "8.57.1",
+    "eslint-config-next": "15.5.19",
+    "postcss": "8.5.16",
+    "tailwindcss": "3.4.19",
+    "typescript": "5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
